@@ -1,7 +1,114 @@
 @import url('https://fonts.googleapis.com/css2?family=Aclonica&display=swap');
 
+*{
+    margin: 0;
+    padding: 0;
+}
+
 .aclonica-regular {
     font-family: "Aclonica", sans-serif;
     font-weight: 400;
     font-style: normal;
+}
+
+.form-problema{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.form-solucao{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.fundo{
+    background-color: #E8D3AA;
+}
+
+.texto{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+}
+
+.texto-logo{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    text-align: center;
+    background-color: #C69A3A;
+}
+
+.titulo{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    text-align: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.form-problema img,
+.form-solucao img{
+        width: 700px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+}
+
+.lista-pontos{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    gap: 20px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    
+}
+
+.logo{
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.antes-depois{
+    font-family: "Aclonica", sans-serif;
+    font-style: normal;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.antes-depois img{
+    height: auto;
+    width: 750px;
+    max-width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.header{
+    background-color: #C69A3A;
+}
+
+p{
+background-color: #C69A3A;
 }
